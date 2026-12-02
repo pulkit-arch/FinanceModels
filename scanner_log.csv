@@ -489,3 +489,10 @@ timestamp,symbol,price,signal,strategies,rsi,vol_ratio,action_taken,order_status
 2026-11-27T22:58:39Z,MSFT,492.85,HOLD,[],32.4,0.43,none,—,no signal
 2026-11-27T22:58:39Z,BTC-USD,59681.49,HOLD,[],25.3,0.92,none,—,no signal
 2026-11-27T22:58:39Z,ETH-USD,1655.06,HOLD,[],28.8,0.91,none,—,no signal
+2026-12-02T12:42:15Z,SPY,739.05,HOLD,[],46.1,0.66,none,—,no signal
+2026-12-02T12:42:15Z,QQQ,670.01,HOLD,[],48.8,0.81,none,—,no signal
+2026-12-02T12:42:15Z,AAPL,351.19,HOLD,[],53.1,0.78,none,—,no signal
+2026-12-02T12:42:15Z,NVDA,156.67,HOLD,[],44.7,0.63,none,—,no signal
+2026-12-02T12:42:15Z,MSFT,475.46,HOLD,[],20.3,1.16,none,—,no signal
+2026-12-02T12:42:15Z,BTC-USD,59924.39,HOLD,[],36.6,0.75,none,—,no signal
+2026-12-02T12:42:15Z,ETH-USD,1681.01,HOLD,[],38.2,0.72,none,—,no signal
